@@ -3,5 +3,5 @@ package main
 import "fmt"
 
 func main() {
-	fmt.Println("Jenkins CI/CD with Go Working!")
+	fmt.Println("Second Jenkins Build Successful!")
 }
